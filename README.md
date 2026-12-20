@@ -15,7 +15,18 @@ Here are some ideas to get you started:
 
 ### Hi, I'm Laís <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" >
 
-I’m a Software Engineer. Currently I'm working as a Front-end developer at [**CAIXA CONSÓRCIO**](https://www.caixaconsorcio.com.br/).
+Systems Analyst currently pursuing a postgraduate degree in AI Engineering, with solid experience in developing scalable web applications, software architecture, and service integration.
+
+Works as a Senior Full Stack Developer with strong proficiency in React js, React Native Angular.js, NestJS, Node.js, JavaScript, and TypeScript. Involved in the entire lifecycle—from architectural definition to implementation, evolution, and maintenance of systems in production.
+
+Experienced in building highly complex applications, REST APIs, authentication and authorization systems, service integrations, state management, asynchronous operations, performance optimization, and automated testing. Committed to software engineering best practices, with a constant focus on scalability, maintainability, and code quality.
+
+Skilled in defining frontend and backend architecture, solution modeling, code reviews, refactoring legacy systems, validating requirements, and making technical decisions that drive the continuous evolution of products.
+
+Combines an "out-of-the-box" perspective, analytical thinking, and technical expertise to transform business requirements into practical, sustainable solutions aligned with software development best practices.
+
+Experienced in leveraging Artificial Intelligence tools for software development—such as Claude and Cursor—to accelerate development, documentation, and test generation, while boosting team productivity. Always ensures that AI-generated code is thoroughly reviewed to maintain high quality and full technical ownership.
+
 #### My current tools 
 📲 Front-end Mobile with React Native  
 🌎 Front-end Web with Reactjs  
@@ -24,13 +35,13 @@ I’m a Software Engineer. Currently I'm working as a Front-end developer at [**
 ✅ Unit test  
 📈 Scrum  
 😄 Pronouns: She/Her  
-🌱 I’m currently learning Node
+🌱 I’m currently learning AI Engineer
 
 ### Languages and Tools:
 
    <div align="center" >
 <a href="https://skillicons.dev"   >
-  <img src="https://skillicons.dev/icons?i=git,vscode,javascript,typescript,css,html,react,next,tailwind,sass,nodejs,express,nest,vue,docker,figma,github,jest,materialui,linux,postman,styledcomponents,vercel,vite,bootstrap,mongodb,postgres,discord,linkedin,instagram" />
+  <img src="https://skillicons.dev/icons?i=typescript,css,html,react,vite,remix,next,tailwind,jest,angular,sass,nest,prisma,docker,azure,gitlab,figma,git,materialui,linux,postman,vercel,bootstrap,mongodb,postgres" />
 </a>
   <br />
 
@@ -39,10 +50,10 @@ I’m a Software Engineer. Currently I'm working as a Front-end developer at [**
 #### 💬 📫 How to reach me:
 
 [![Linkedin Badge](https://img.shields.io/badge/-Linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/laisbatistapereira/)](https://www.linkedin.com/in/laisbatistapereira/) 
-[![Gmail Badge](https://img.shields.io/badge/-laisbatistapereira@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:laisbatistapereira@gmail.com)](mailto:laisbatistapereira@gmail.com)
+[![Gmail Badge](https://img.shields.io/badge/-lais.batista.pereira@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:lais.batista.pereira@gmail.com)](mailto:lais.batista.pereira@gmail.com)
 [![Instagram Badge](https://img.shields.io/badge/-Instagram-purple?style=flat-square&logo=Instagram&logoColor=white&link=https://www.linkedin.com/in/laisbatistapereira/)](https://www.instagram.com/laisbat/)
 
-![](https://komarev.com/ghpvc/?username=cesarhfborges&style=for-the-badge) 
+![](https://komarev.com/ghpvc/?username=laisbat&style=for-the-badge) 
 
 
 ### 📊 Estatísticas
